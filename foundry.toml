@@ -1,0 +1,17 @@
+[profile.default]
+src = "src"
+out = "out"
+test = "test"
+libs = ["lib"]
+auto_detect_solc = true
+remappings = [
+    "forge-std/=lib/forge-std/src/",
+    "openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/",
+    "v2-core/=lib/v2-core/",
+    "v2-periphery/=lib/v2-periphery/"
+]
+
+# pragma version mismatch 무시
+ignored-error-codes = [1878]
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
